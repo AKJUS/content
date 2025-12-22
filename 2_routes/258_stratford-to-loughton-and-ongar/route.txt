@@ -1,0 +1,58 @@
+Title: Stratford to Loughton and Ongar
+
+----
+
+Subtitle: Woodford and Loughton Branch
+
+----
+
+Section: 4
+
+----
+
+Company: companies/great-eastern
+
+----
+
+Stops:
+
+- stations/stratford
+- stations/low-leyton
+- stations/leytonstone
+- stations/snaresbrook
+- stations/george-lane
+- stations/woodford
+- stations/buckhurst-hill
+- stations/loughton
+- stations/chigwell-road
+- stations/theydon
+- stations/epping
+- stations/north-weald
+- stations/black-hall
+- stations/ongar
+
+----
+
+Text:
+
+This is a line 7 miles long, skirting the borders of Epping Forest, in which Queen Elizabeth was accustomed to engage in the stag hunt. Modern times, however, have greatly changed its aspect; still it has its attractions for the lover of picnics.
+
+[Low Leyton](/stations/low-leyton) station.
+
+[Leytonstone](/stations/leytonstone), near to which Roman, &c., remains have been discovered. The church is very old; it has the tomb of Strype, the antiquary.
+
+[Snaresbrook](/stations/snaresbrook) and [George Lane](/stations/george-lane) stations.
+
+[Woodford](/stations/woodford), a telegraph station, affording a quiet retreat to the citizens of London, after the toils of business.
+
+In the churchyard is a yew tree of immense circumference.
+
+[Buckhurst Hill](/stations/buckhurst-hill) station.
+
+(place: england/essex/loughton)
+
+[Chigwell Road](/stations/chigwell-road), the village to the right on the borders of Hainhault Forest, once celebrated for its immense oak tree, 36 feet in circumference. It was overthrown by the effects of a storm in 1820, and part of it used in the construction of the pulpit in St. Pancras Church, London.
+
+[Theydon](/stations/theydon), [Epping](/stations/epping), [North Weald](/stations/north-weald), and [Blake Hall](/stations/blake-hall) stations.
+
+[Ongar](/stations/ongar), the present terminus of the line. It has a park and remains of a moated castle, from which is a pretty landscape.

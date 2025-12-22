@@ -1,0 +1,37 @@
+Title: Stratford to Water Lane
+
+----
+
+Section: 4
+
+----
+
+Company: companies/great-eastern
+
+----
+
+Stops:
+
+- stations/stratford
+- stations/lea-bridge
+- stations/tottenham
+- stations/park-lane
+- stations/angel-road
+
+----
+
+Text:
+
+(place: england/essex/stratford)
+
+The next station on leaving [Stratford](/stations/stratford) is
+
+(place: england/essex/lea-bridge)
+
+(place: england/essex/tottenham)
+
+[Park Lane](/stations/park-lane) station.
+
+[Angel Road](/stations/angel-road) follows immediately after, important only as being the junction of the
+
+(route: angel-road-to-edmonton-and-enfield)

@@ -1,0 +1,32 @@
+Title: London to Cambridge, Ely, & Yarmouth
+
+----
+
+Section: 4
+
+----
+
+Company: companies/great-eastern
+
+----
+
+Stops:
+
+- stations/bishopsgate
+- stations/mile-end
+- stations/bow
+- stations/stratford
+
+----
+
+Text:
+
+(smcp: The) terminus of the Great Eastern Railway is situated at the end of [Bishopsgate](/stations/bishopsgate)-street, from which it is separated by a lofty iron railing and gates. Passing through the "Way In" we enter an interior court, extending round each side of the terminus, the road up the ascent to the left leading to the booking offices, and that to the right to the platform of the arrival trains. The terminus is built on an elevation, and is one of the handsomest (externally) in London.
+
+Threading our course through the labyrinth of streets which present themselves in this part of London, the train, after clearing the station at [Mile End](/stations/mile-end), soon emerges from the gloom consequent thereon, upon a purer and more congenial atmosphere. Leaving Victoria Park a little to our left, we pass the North London station at [Bow](/stations/bow), about half a mile beyond which we cross the river Lea, and enter the county of [Essex](/counties/essex).
+
+(place: england/essex/stratford)
+
+(route: stratford-to-loughton-and-ongar)
+
+(route: stratford-to-water-lane)
