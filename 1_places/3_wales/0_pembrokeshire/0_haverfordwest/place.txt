@@ -19,8 +19,7 @@ Info:
   desc: Tuesday and Saturday.
 -
   term: Fairs
-  desc: March 20th, April 14th, May 12th, June 12th, July 18th, August 9th, September 4th and 23rd,
-  October 18th, and December 10th.
+  desc: March 20th, April 14th, May 12th, June 12th, July 18th, August 9th, September 4th and 23rd, October 18th, and December 10th.
 
 ----
 

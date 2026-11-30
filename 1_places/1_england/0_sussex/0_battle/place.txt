@@ -15,7 +15,7 @@ Info:
   term: Omnibuses
   desc: to and from the station.
 -
-  term: Post Horses, Flys, &c
+  term: "Post Horses, Flys, &c"
   desc: at the hotel.
 -
   term: Market Day

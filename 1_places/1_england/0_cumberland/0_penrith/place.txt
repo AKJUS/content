@@ -13,8 +13,7 @@ Info:
   desc: 7,189.
 -
   term: Hotels
-  desc: The George, Family and Commercial;
-  New Crown.
+  desc: The George, Family and Commercial; New Crown.
 -
   term: Fairs
   desc: March 1st, April 5th and 24th, 3rd Tuesday in October, Whit and Martinmas Tuesday.

@@ -10,14 +10,13 @@ Info:
 
 -
   term: Hotels
-  desc: The Lake, Coffee's; Royal Victoria, O'Leary's--both on the margin of the Lake; The Railway, by the station; Kenmare Arms; Royal Hibernian.
+  desc: "The Lake, Coffee's; Royal Victoria, O'Leary's--both on the margin of the Lake; The Railway, by the station; Kenmare Arms; Royal Hibernian."
 -
   term: Tariff of Cars
   desc: Viz., one horse car, for two persons, 10d. per mile; for three or four, 1s. per mile. Carriage and pair horses, 1s. 6d. per mile. Ponies, 5s per day.
 -
   term: Two-Oared Boat
-  desc: 7b. 6d. per day; four-oared, 15s.; and 6 oared, 21s. per day.
-  desc: Car Drivers and Boatmen's hire *included in the above charges*. Guides are 3s. 6d. per day each, and Buglers, 5s.
+  desc: "Car Drivers and Boatmen's hire *included in the above charges*. Guides are 3s. 6d. per day each, and Buglers, 5s."
 -
   term: Boats
   desc: on the lakes, 1s. 6d per hour.

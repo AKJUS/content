@@ -19,9 +19,7 @@ Info:
   desc: Thursday.
 -
   term: Fairs
-  desc: Thursday after Jan. 17th, first Thursday
-  in Lent, second Thursday before Easter, Ascension
-  Day, Thursday in Trinity Week, Old Lammas Day.
+  desc: Thursday after Jan. 17th, first Thursday in Lent, second Thursday before Easter, Ascension Day, Thursday in Trinity Week, Old Lammas Day.
 
 ----
 

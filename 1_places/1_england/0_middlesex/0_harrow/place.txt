@@ -16,12 +16,12 @@ Info:
   desc: 1 mile.
 -
   term: Hotel
-  desc: King's Head
+  desc: "King's Head"
 -
   term: Omnibuses
   desc: to and from the station.
 -
-  term: Post Horses, Flys, &c
+  term: "Post Horses, Flys, &c"
   desc: at the station and hotels. Tariff--1s. 6d. per mile.
 -
   term: Coaches

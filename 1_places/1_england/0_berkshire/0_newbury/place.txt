@@ -19,8 +19,7 @@ Info:
   desc: Thursday.
 -
   term: Fairs
-  desc: Holy Thursday, July 5th, September 4th,
-  and November 6th.
+  desc: Holy Thursday, July 5th, September 4th, and November 6th.
 
 ----
 

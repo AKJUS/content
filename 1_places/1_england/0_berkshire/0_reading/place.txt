@@ -10,8 +10,7 @@ Info:
 
 -
   term: Hotel
-  desc: Great Western; George; Upper Ship;
-  Angel.
+  desc: Great Western; George; Upper Ship; Angel.
 -
   term: Market Days
   desc: Wednesday and Saturday.

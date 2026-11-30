@@ -13,9 +13,7 @@ Info:
   desc: Wednesday and Saturday.
 -
   term: Fairs
-  desc: January 5th, March 1st, Easter Monday
-  May 22nd, July 4th, September 1st, October 12th
-  and November 23rd.
+  desc: January 5th, March 1st, Easter Monday May 22nd, July 4th, September 1st, October 12th and November 23rd.
 
 ----
 

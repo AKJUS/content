@@ -12,7 +12,7 @@ Info:
   term: Hotel
   desc: Leicester Arms.
 -
-  term: Post Horses, Flys, &c
+  term: "Post Horses, Flys, &c"
   desc: at the station and hotel.
 -
   term: Fair

@@ -10,8 +10,7 @@ Info:
 
 -
   term: Hotels
-  desc: |
-    King's Arms and Royal Hotel; Joesph Sly. See *Household Words*, Nos. 395 and 396, October 1857, where this hotel is noticed in the following terms: "The order was promptly executed (truly, all orders were so, in that excellent hotel)." We can certainly endorse the remark of Mr. Dickens.
+  desc: 'King''s Arms and Royal Hotel; Joesph Sly. See *Household Words*, Nos. 395 and 396, October 1857, where this hotel is noticed in the following terms: "The order was promptly executed (truly, all orders were so, in that excellent hotel)." We can certainly endorse the remark of Mr. Dickens.'
 -
   term: Market Days
   desc: Wednesday and Saturday.

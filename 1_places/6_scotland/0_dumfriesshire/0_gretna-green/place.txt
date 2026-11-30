@@ -12,8 +12,8 @@ Info:
   term: Hotel
   desc: Gretna Hall.
 -
-  term: Post Horses, Flys, &c
-  desc: |
+  term: "Post Horses, Flys, &c"
+  desc: |-
     at the station and hotel.
     Tariff -- 1s. 6d. per mile; post boy, 3d. per mile; one horse vehicle, 1s. per mile or 15s. per day; gig, 12s. per day; riding horse, 6s. to 7s. per day; pony, 5s. to 5s. 6d. per day.
 -

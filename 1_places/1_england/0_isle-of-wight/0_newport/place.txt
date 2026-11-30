@@ -17,7 +17,7 @@ Info:
   desc: Bugle; Star; Green Dragon.
 -
   term: Coaches
-  desc: to and from Cowes&#58; Ryde, Yarmouth, and the places on the Eastern Route of the Island.
+  desc: "to and from Cowes: Ryde, Yarmouth, and the places on the Eastern Route of the Island."
 -
   term: Boat
   desc: between Wootton Bridge and Portsmouth, daily.

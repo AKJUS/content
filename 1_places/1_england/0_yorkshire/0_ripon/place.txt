@@ -16,14 +16,7 @@ Info:
   desc: Thursday.
 -
   term: Fairs
-  desc: >
-    Last Thursday in January; May 13th and
-    14th; frst Thursday and Friday in June;
-    first Thursday in October, for sheep;
-    first Thursday in November, and November
-    23rd; also wool fairs, commencing first
-    Thursday in June, and every alternate
-    Thursday during the season.
+  desc: Last Thursday in January; May 13th and 14th; first Thursday and Friday in June; first Thursday in October, for sheep; first Thursday in November, and November 23rd; also wool fairs, commencing first Thursday in June, and every alternate Thursday during the season.
 -
   term: Races
   desc: in August.

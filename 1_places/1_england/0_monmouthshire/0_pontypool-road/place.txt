@@ -8,8 +8,7 @@ Section: 2
 
 Notes:
 
-- Distance from the town of the
-same name, 1½ mile.
+- Distance from the town of the same name, 1½ mile.
 - A telegraph station.
 
 ----

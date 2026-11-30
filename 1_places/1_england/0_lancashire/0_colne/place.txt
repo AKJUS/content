@@ -16,9 +16,7 @@ Info:
   desc: Wednesday and Saturday.
 -
   term: Fairs
-  desc: >
-    March 7, May 13, October 11, and
-    December 21.
+  desc: March 7, May 13, October 11, and December 21.
 -
   term: Bankers
   desc: Birkbecks and Co.

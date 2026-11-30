@@ -19,7 +19,7 @@ Info:
   desc: Third Tuesday in March, May 14th, June 24th (wool), Tuesday before July 20th, September 25th, and November 19th.
 -
   term: Races
-  desc; in April.
+  desc: in April.
 
 ----
 

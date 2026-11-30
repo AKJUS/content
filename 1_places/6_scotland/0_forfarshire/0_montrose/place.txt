@@ -10,14 +10,13 @@ Info:
 
 -
   term: Hotels
-  desc: Star; White Horse; Crown.
+  desc: "Star; White Horse; Crown."
 -
   term: Market Day
   desc: Friday.
 -
   term: Fairs
-  desc: Friday after Wlut Sunday, o. s.; and Mar-
-  tinmas, *o.s.*
+  desc: Friday after Whit Sunday, o. s.; and Martinmas, *o.s.*
 
 ----
 

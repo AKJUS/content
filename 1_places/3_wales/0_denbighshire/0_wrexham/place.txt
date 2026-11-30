@@ -12,7 +12,7 @@ Info:
   term: Hotel
   desc: Wynnstay Arms.
 -
-  term: Post Horses, Flys, &c
+  term: "Post Horses, Flys, &c"
   desc: at the station and hotels. Tariff--1s. 6d. per mile, post boy 3d. per mile.
 -
   term: Market Days

@@ -16,8 +16,7 @@ Info:
   desc: Tuesday.
 -
   term: Fates
-  desc: April 5th, Whit Tuesday, August 2nd,
-  October 2nd, Tuesday after November 1st, and December 17th.
+  desc: April 5th, Whit Tuesday, August 2nd, October 2nd, Tuesday after November 1st, and December 17th.
 
 ----
 

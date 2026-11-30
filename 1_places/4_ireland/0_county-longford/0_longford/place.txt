@@ -10,11 +10,10 @@ Info:
 
 -
   term: Hotel
-  desc: Sutcliffe's.
+  desc: "Sutcliffe's."
 -
   term: Fairs
-  desc: March 25th, June 10th, August 19th, and
-  October 22nd.
+  desc: March 25th, June 10th, August 19th, and October 22nd.
 -
   term: Market Day
   desc: Saturday.

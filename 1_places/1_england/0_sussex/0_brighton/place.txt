@@ -4,28 +4,24 @@ Title: Brighton
 
 Info:
 
-- 
+-
   term: Population
   desc: 77,693.
-- 
+-
   term: Hotels
-  desc: 'The Grand Hotel; The Bedford; Royal York; Bristol; Old Ship; Pier; the Clarence, &c.'
-- 
+  desc: "The Grand Hotel; The Bedford; Royal York; Bristol; Old Ship; Pier; the Clarence, &c."
+-
   term: Omnibuses
-  desc: >
-    to and from the station and Hove every
-    train.
-- 
+  desc: to and from the station and Hove every train.
+-
   term: Market Days
   desc: Tuesday (corn), and Saturday.
-- 
+-
   term: Fairs
   desc: Holy Thursday, and September 4th.
-- 
+-
   term: Bankers
-  desc: >
-    Hall, Lloyd, Bevan, and West; London and
-    County Bank; J. G. Cockburn.
+  desc: Hall, Lloyd, Bevan, and West; London and County Bank; J. G. Cockburn.
 
 ----
 
@@ -67,31 +63,12 @@ As the Brighton excursionist will go to the Devil's Dyke, as a matter of course,
 
 ----
 
-Distances: 
-
-----
-
-Title-short: 
-
-----
-
-Subtitle: 
-
-----
-
 Desc: This once famous resort of royalty and fashion may now, through the levelling of the railroad, be fairly entitled to the appellation of the Marine Metropolis.
 
 ----
 
 Section: 1
 
-----
-
-Children: 
-
-----
-
-Links: 
 
 ----
 
